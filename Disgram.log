@@ -4957,3 +4957,22 @@ https://t.me/Sleep_Leaks/850
 2026-12-19 12:01:29,339 [main] INFO: Successfully generated new GitHub App installation token
 2026-12-19 12:01:29,358 [main] INFO: Git authentication configured for repository: Telecord-Disgram/KQM-WuWaFeed
 2026-12-19 12:01:31,533 [main] INFO: Log files to be committed: Disgram.log
+2026-12-19 17:55:43,866 [main] INFO: Successfully pulled latest repository state
+2026-12-19 17:55:43,907 [main] INFO: Repository updated with latest changes
+2026-12-19 17:55:43,908 [main] INFO: Chunked 2 channels into 2 worker groups
+2026-12-19 17:55:43,909 [main] INFO: Starting Waitress WSGI server on port 10000...
+2026-12-19 17:55:43,909 [main] INFO: Disgram bot is running with health check endpoint.
+2026-12-19 17:55:43,910 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-19 17:55:44,511 [main] INFO: Serving on http://0.0.0.0:10000
+2026-12-19 17:55:52,413 [main] INFO: cryptg detected, it will be used for encryption
+2026-12-19 17:55:54,883 [main] WARNING: Task queue depth is 1
+2026-12-19 17:55:55,606 [main] INFO: Connecting to 91.108.56.190:443/TcpFull...
+2026-12-19 17:55:55,609 [main] INFO: Connection to 91.108.56.190:443/TcpFull complete!
+2026-12-19 17:55:55,720 [main] INFO: Telethon connected successfully to DC 5 at 91.108.56.190
+2026-12-19 17:55:55,808 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-19 17:55:58,522 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-19 17:56:01,508 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-19 17:56:04,019 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-19 18:00:42,590 [main] INFO: Background commit triggered by scheduled, committing log changes...
+2026-12-19 18:00:42,598 [main] INFO: Git authentication configured for repository: Telecord-Disgram/KQM-WuWaFeed
+2026-12-19 18:00:44,196 [main] INFO: Log files to be committed: Disgram.log
