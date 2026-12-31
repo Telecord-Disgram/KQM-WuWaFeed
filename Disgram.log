@@ -397,3 +397,372 @@ https://t.me/waves_wuthering/14082
 2026-12-30 18:01:39,774 [main] INFO: Successfully generated new GitHub App installation token
 2026-12-30 18:01:39,789 [main] INFO: Git authentication configured for repository: Telecord-Disgram/KQM-WuWaFeed
 2026-12-30 18:01:42,446 [main] INFO: Log files to be committed: Disgram.log
+2026-12-30 18:02:31,509 [main] INFO: Successfully pulled latest repository state
+2026-12-30 18:02:31,509 [main] INFO: Repository updated with latest changes
+2026-12-30 18:02:31,510 [main] INFO: Chunked 2 channels into 2 worker groups
+2026-12-30 18:02:31,510 [main] INFO: Starting Waitress WSGI server on port 10000...
+2026-12-30 18:02:31,511 [main] INFO: Disgram bot is running with health check endpoint.
+2026-12-30 18:02:31,512 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 18:02:31,899 [main] INFO: Serving on http://0.0.0.0:10000
+2026-12-30 18:02:38,803 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 18:02:43,849 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 18:02:48,605 [main] WARNING: Task queue depth is 1
+2026-12-30 18:02:49,608 [main] WARNING: Task queue depth is 2
+2026-12-30 18:02:54,706 [main] WARNING: Task queue depth is 3
+2026-12-30 18:02:58,543 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 18:02:59,519 [main] INFO: cryptg detected, it will be used for encryption
+2026-12-30 18:02:59,611 [main] WARNING: Task queue depth is 4
+2026-12-30 18:03:01,408 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 18:03:04,652 [main] WARNING: Task queue depth is 5
+2026-12-30 18:03:04,706 [main] INFO: Connecting to 91.108.56.190:443/TcpFull...
+2026-12-30 18:03:04,709 [main] INFO: Connection to 91.108.56.190:443/TcpFull complete!
+2026-12-30 18:03:04,798 [main] INFO: Telethon connected successfully to DC 5 at 91.108.56.190
+2026-12-30 18:08:01,409 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 18:08:04,612 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 18:08:07,007 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 18:08:10,405 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 18:08:12,415 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 18:13:12,416 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 18:13:15,814 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 18:13:18,314 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 18:13:21,611 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 18:13:23,818 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 18:18:23,823 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 18:18:26,712 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 18:18:28,617 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 18:18:31,808 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 18:18:33,915 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 18:23:33,916 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 18:23:36,609 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 18:23:38,717 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 18:23:42,305 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 18:23:46,012 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 18:28:46,013 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 18:28:49,399 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 18:28:51,408 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 18:28:54,412 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 18:28:56,308 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 18:33:56,309 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 18:33:59,512 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 18:34:01,416 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 18:34:04,509 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 18:34:07,213 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 18:39:07,214 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 18:39:10,203 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 18:39:12,009 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 18:39:14,900 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 18:39:16,711 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 18:44:16,712 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 18:44:19,608 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 18:44:21,319 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 18:44:24,299 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 18:44:27,109 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 18:49:27,110 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 18:49:30,602 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 18:49:32,613 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 18:49:35,710 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 18:49:38,118 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 18:54:38,119 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 18:54:41,210 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 18:54:43,410 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 18:54:46,400 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 18:54:48,518 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 18:59:48,518 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 18:59:51,303 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 18:59:53,105 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 18:59:55,807 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 18:59:58,306 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 19:04:58,307 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 19:05:01,111 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 19:05:03,010 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 19:05:06,408 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 19:05:08,816 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 19:10:08,899 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 19:10:12,101 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 19:10:14,317 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 19:10:17,310 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 19:10:19,523 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 19:15:19,599 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 19:15:22,713 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 19:15:24,917 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 19:15:27,902 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 19:15:29,921 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 19:20:29,922 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 19:20:32,709 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 19:20:34,512 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 19:20:37,404 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 19:20:40,013 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 19:25:40,014 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 19:25:42,708 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 19:25:44,417 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 19:25:47,609 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 19:25:49,509 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 19:30:49,510 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 19:30:52,214 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 19:30:54,718 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 19:30:57,706 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 19:31:00,010 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 19:36:00,011 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 19:36:03,102 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 19:36:06,031 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 19:36:09,312 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 19:36:12,211 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 19:41:12,212 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 19:41:15,002 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 19:41:17,118 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 19:41:20,206 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 19:41:22,910 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 19:46:22,911 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 19:46:25,699 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 19:46:27,719 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 19:46:30,713 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 19:46:32,607 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 19:51:32,608 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 19:51:35,508 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 19:51:37,508 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 19:51:40,809 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 19:51:42,812 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 19:56:42,813 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 19:56:45,912 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 19:56:47,909 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 19:56:50,800 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 19:56:52,807 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 20:01:52,808 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 20:01:55,614 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 20:01:57,607 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 20:02:00,604 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 20:02:02,811 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 20:07:02,813 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 20:07:05,901 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 20:07:08,209 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 20:07:11,105 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 20:07:13,413 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 20:12:13,416 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 20:12:16,412 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 20:12:20,426 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 20:12:23,904 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 20:12:26,211 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 20:17:26,212 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 20:17:29,202 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 20:17:31,115 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 20:17:34,110 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 20:17:35,915 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 20:22:36,000 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 20:22:39,009 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 20:22:40,616 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 20:22:43,510 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 20:22:45,310 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 20:27:45,310 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 20:27:48,212 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 20:27:50,115 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 20:27:53,108 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 20:27:55,018 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 20:32:55,019 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 20:32:57,908 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 20:32:59,999 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 20:33:03,210 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 20:33:05,209 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 20:38:05,210 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 20:38:08,107 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 20:38:10,017 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 20:38:13,210 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 20:38:15,609 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 20:43:15,610 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 20:43:18,809 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 20:43:21,410 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 20:43:24,408 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 20:43:28,799 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 20:48:28,800 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 20:48:32,206 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 20:48:34,728 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 20:48:38,012 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 20:48:40,309 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 20:53:40,310 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 20:53:43,207 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 20:53:45,308 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 20:53:48,199 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 20:53:50,117 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 20:58:50,118 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 20:58:53,105 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 20:58:54,910 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 20:58:57,708 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 20:58:59,805 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 21:03:59,806 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 21:04:03,299 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 21:04:05,805 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 21:04:08,711 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 21:04:10,618 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 21:09:10,619 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 21:09:13,410 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 21:09:15,214 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 21:09:18,704 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 21:09:20,508 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 21:14:20,508 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 21:14:24,101 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 21:14:26,110 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 21:14:29,601 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 21:14:31,907 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 21:19:31,908 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 21:19:34,905 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 21:19:36,610 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 21:19:39,711 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 21:19:41,909 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 21:24:41,910 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 21:24:44,813 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 21:24:47,114 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 21:24:50,112 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 21:24:52,711 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 21:29:52,712 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 21:29:55,609 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 21:29:57,509 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 21:30:00,702 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 21:30:02,813 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 21:35:02,814 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 21:35:06,009 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 21:35:08,408 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 21:35:11,406 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 21:35:13,527 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 21:40:13,529 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 21:40:16,311 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 21:40:18,407 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 21:40:21,311 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 21:40:23,515 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 21:45:23,517 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 21:45:26,502 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 21:45:28,509 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 21:45:31,401 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 21:45:33,811 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 21:50:33,813 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 21:50:36,604 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 21:50:38,510 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 21:50:41,405 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 21:50:43,417 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 21:55:43,418 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 21:55:46,110 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 21:55:47,810 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 21:55:50,801 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 21:55:53,224 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 22:00:53,225 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 22:00:56,005 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 22:00:58,199 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 22:01:01,100 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 22:01:03,015 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 22:06:03,099 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 22:06:06,206 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 22:06:08,317 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 22:06:11,303 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 22:06:13,720 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 22:11:13,799 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 22:11:17,702 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 22:11:20,115 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 22:11:23,204 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 22:11:25,919 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 22:16:25,920 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 22:16:28,806 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 22:16:30,910 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 22:16:33,705 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 22:16:35,714 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 22:21:35,715 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 22:21:38,700 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 22:21:40,610 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 22:21:43,411 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 22:21:45,615 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 22:26:45,616 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 22:26:48,400 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 22:26:50,407 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 22:26:53,503 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 22:26:55,316 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 22:31:55,317 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 22:31:58,107 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 22:32:00,208 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 22:32:03,102 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 22:32:05,308 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 22:37:05,308 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 22:37:08,616 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 22:37:11,009 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 22:37:13,901 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 22:37:15,818 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 22:42:15,820 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 22:42:19,003 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 22:42:20,711 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 22:42:23,606 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 22:42:25,606 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 22:47:25,607 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 22:47:28,409 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 22:47:30,119 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 22:47:32,903 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 22:47:35,218 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 22:52:35,301 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 22:52:38,212 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 22:52:40,110 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 22:52:43,210 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 22:52:45,318 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 22:57:45,319 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 22:57:48,204 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 22:57:50,512 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 22:57:53,814 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 22:57:55,810 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 23:02:55,811 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 23:02:58,611 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 23:03:00,515 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 23:03:04,005 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 23:03:05,909 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 23:08:05,910 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 23:08:09,102 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 23:08:11,006 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 23:08:14,007 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 23:08:16,107 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 23:13:16,108 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 23:13:19,008 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 23:13:20,816 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 23:13:23,812 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 23:13:25,909 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 23:18:25,910 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 23:18:29,511 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 23:18:31,513 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 23:18:34,410 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 23:18:36,317 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 23:23:36,400 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 23:23:40,002 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 23:23:41,904 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 23:23:45,012 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 23:23:47,115 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 23:28:47,200 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 23:28:49,909 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 23:28:51,618 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 23:28:54,599 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 23:28:56,511 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 23:33:56,512 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 23:33:59,306 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 23:34:01,009 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 23:34:04,409 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 23:34:06,317 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 23:39:06,318 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 23:39:09,705 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 23:39:11,812 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 23:39:15,109 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 23:39:17,117 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 23:44:17,199 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 23:44:20,611 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 23:44:22,417 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 23:44:25,807 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 23:44:28,214 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 23:49:28,215 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 23:49:31,506 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 23:49:33,413 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 23:49:36,210 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 23:49:38,115 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 23:54:38,205 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 23:54:41,107 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 23:54:43,712 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 23:54:46,603 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 23:54:48,506 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-30 23:59:48,507 [main] INFO: Spawning worker 0 for channels: waves_wuthering
+2026-12-30 23:59:51,206 [worker-0] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-30 23:59:53,513 [main] INFO: Spawning worker 1 for channels: Sleep_Leaks
+2026-12-30 23:59:56,402 [worker-1] INFO: Scraping messages from Telegram channel: Sleep_Leaks (Attempt 1)
+2026-12-30 23:59:58,219 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-31 00:02:28,722 [main] INFO: Background commit triggered by scheduled, committing log changes...
+2026-12-31 00:02:29,503 [main] INFO: Successfully generated new GitHub App installation token
+2026-12-31 00:02:29,511 [main] INFO: Git authentication configured for repository: Telecord-Disgram/KQM-WuWaFeed
+2026-12-31 00:02:31,995 [main] INFO: Log files to be committed: Disgram.log
